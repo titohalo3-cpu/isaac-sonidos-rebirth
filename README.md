@@ -1,5 +1,33 @@
 # Isaac: recuperar sonidos del Rebirth en Repentance
 
+> **Resumen sincero:** esto es un parche parcial. Si te faltan Afterbirth o Afterbirth+, **la única solución completa es comprarlos**. Estos scripts solo devuelven una parte de los sonidos; los gráficos y animaciones rotos no tienen arreglo sin el DLC.
+
+## Lo que me pasó
+
+Tenía The Binding of Isaac: Rebirth con Repentance y Repentance+, pero no Afterbirth ni Afterbirth+. Esto es lo que pasaba:
+
+- **Mods de descripciones de objetos (External Item Descriptions):** funcionaban, pero el juego tenía animaciones rotas y le faltaban sonidos. Al principio pensé que la culpa era de los mods.
+- **Reinstalar y verificar archivos** en Steam no cambiaba nada.
+- **Con Repentance y Repentance+ activados a la vez** el juego no arrancaba.
+- **El Rebirth solo** se veía y sonaba bien, pero no admite mods de Lua, así que no tenía descripciones de objetos.
+
+En `Documents/My Games/Binding of Isaac Repentance/log.txt` salía `Failed to open resources/packed/afterbirth.a`, seguido de cientos de `Failed to open sample`. **El problema no eran los mods:** faltaba el DLC Afterbirth, que Repentance necesita para funcionar bien.
+
+Lo que conseguí sin comprar nada:
+
+| | Antes | Después |
+|---|---|---|
+| Sonidos que fallan | 220 | 127 |
+| Gráficos y animaciones que faltan | 609 | 609 |
+
+- Los 127 sonidos que quedan son exclusivos de Afterbirth y no están en ningún archivo del Rebirth.
+- Revisé los 609 gráficos uno a uno contra los archivos del Rebirth y ninguno está. Por eso, por ejemplo, las monedas parpadean.
+- Los FPS no tienen nada que ver: el motor del juego está limitado a 60.
+
+**Conclusión:** comprar el pack «The Binding of Isaac: Rebirth Complete Bundle» en Steam, que solo cobra los DLC que te falten. Es lo único que lo arregla todo. Estos scripts sirven para jugar mientras tanto con algo más de sonido, o para aprender cómo están hechos los archivos `.a` del juego.
+
+## Qué hacen los scripts
+
 Si tienes **The Binding of Isaac: Repentance** pero no el DLC **Afterbirth**, falta el archivo `resources/packed/afterbirth.a` y el juego no encuentra unos 220 sonidos (`Failed to open sample` en `log.txt`).
 
 Muchos de esos sonidos están en el `sfx.a` del Rebirth base, solo que con otro nombre. Estos scripts los sacan y los colocan donde Repentance los busca. En mi instalación recuperan **92 de 219**; el resto es exclusivo de Afterbirth.
