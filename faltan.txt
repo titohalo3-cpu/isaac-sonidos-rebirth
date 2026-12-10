@@ -1,0 +1,219 @@
+sfx/Cave Monster Roar.wav
+sfx/DangleWhistle.wav
+sfx/Drip1.wav
+sfx/Drop2.wav
+sfx/Drop3.wav
+sfx/Feedback/1 up theremin.wav
+sfx/Feedback/band aid pick up.wav
+sfx/Feedback/battery charge.wav
+sfx/Feedback/beep.wav
+sfx/Feedback/blood bank spawn.wav
+sfx/Feedback/book page turn.wav
+sfx/Feedback/boss 2 intro errorbuzz.wav
+sfx/Feedback/castleportcullis.wav
+sfx/Feedback/character select left.wav
+sfx/Feedback/character select right.wav
+sfx/Feedback/chest drop 1.wav
+sfx/Feedback/chest open 1.wav
+sfx/Feedback/choir.wav
+sfx/Feedback/coin slot.wav
+sfx/Feedback/death card mix.wav
+sfx/Feedback/dime drop.wav
+sfx/Feedback/door heavy close.wav
+sfx/Feedback/door heavy open.wav
+sfx/Feedback/golden key.wav
+sfx/Feedback/happy rainbow with giggle.wav
+sfx/Feedback/hell portal 2.wav
+sfx/Feedback/hell portal.wav
+sfx/Feedback/holy!.wav
+sfx/Feedback/key drop 2.wav
+sfx/Feedback/key pickup guantlet 4.wav
+sfx/Feedback/lock break 1.wav
+sfx/Feedback/lock break 3.wav
+sfx/Feedback/nickel drop.wav
+sfx/Feedback/penny drop 1.wav
+sfx/Feedback/power up 3.wav
+sfx/Feedback/power up 4.wav
+sfx/Feedback/power up 7.wav
+sfx/Feedback/power up spewer.wav
+sfx/Feedback/power up1.wav
+sfx/Feedback/satan room appear.wav
+sfx/Feedback/slotspawn 0.wav
+sfx/Feedback/slotspawn 2.wav
+sfx/Feedback/slotspawn1.wav
+sfx/Feedback/summonsound.wav
+sfx/Feedback/superholy.wav
+sfx/Feedback/thumbs down.wav
+sfx/Feedback/thumbs up.wav
+sfx/Feedback/unlock.wav
+sfx/Frail Charge.wav
+sfx/Greed SFX/Coin Destruction/Coin Destroy.wav
+sfx/Greed SFX/Coins Falling/Coins Falling 1.wav
+sfx/Greed SFX/Coins Falling/Coins Falling 2.wav
+sfx/Greed SFX/Greed Death/Greed Death Scream4.wav
+sfx/Greed SFX/Greed Death/Greed Turns to Gold.wav
+sfx/Greed SFX/Greed Death/Greed Turns to Gold2.wav
+sfx/Greed SFX/Greed Roar/Greed Roar1.wav
+sfx/Greed SFX/Greed Roar/Greed Roar2.wav
+sfx/Greed SFX/Greed Shooting/Spitting v1.wav
+sfx/Greed SFX/Greed Shooting/Spitting v2.wav
+sfx/Greed SFX/Greed Shooting/Spitting v3.wav
+sfx/Greed SFX/Greed Slot Eyes/Pull Slot.wav
+sfx/Greed SFX/Greed Slot Eyes/Spin Loop.wav
+sfx/Greed SFX/Greed Slot Eyes/Stop.wav
+sfx/Greed SFX/Greed Slot Eyes/Win Loop End Sound.wav
+sfx/Greed SFX/Greed Slot Eyes/Win Loop.wav
+sfx/Greed SFX/Greed Spinning Lariat SFX/Lasso_Spin_Fast_Loop_1a.wav
+sfx/Greed SFX/Greed Spinning Lariat SFX/Lasso_Spin_Fast_Loop_2a.wav
+sfx/Greed SFX/Greed Spinning Lariat SFX/Lasso_Spin_Slow_Loop_1a.wav
+sfx/Hush Charge.wav
+sfx/LittlehornCough.wav
+sfx/LittlehornGrunt1.wav
+sfx/LittlehornGrunt2.wav
+sfx/Loops/fire burning.wav
+sfx/Loops/insect swarm.wav
+sfx/Maw Of The Void.wav
+sfx/Mom/evil laugh.wav
+sfx/Mom/filter death 1.wav
+sfx/Mom/filter evil laugh.wav
+sfx/Mom/filter hurt 1.wav
+sfx/Mom/filter hurt 2.wav
+sfx/Mom/filter hurt.wav
+sfx/Mom/grunt 2.wav
+sfx/Mom/grunt 3.wav
+sfx/Mom/grunt 4.wav
+sfx/Mom/grunt.wav
+sfx/Mom/hurt 1.wav
+sfx/Mom/hurt 2.wav
+sfx/Mom/hurt 3.wav
+sfx/Mom/mom muffle 2.wav
+sfx/Mom/mom muffle 3.wav
+sfx/Mom/mom muffle 4.wav
+sfx/Mom/mom muffle.wav
+sfx/Mom/mom.wav
+sfx/Mom/mom2.wav
+sfx/Mom/mom3.wav
+sfx/Mom/vox death.wav
+sfx/Monster Roar 02.wav
+sfx/Monster Roar 03.wav
+sfx/Player/baby hurt 1.wav
+sfx/Player/baby hurt 2.wav
+sfx/Player/baby hurt 3.wav
+sfx/Player/derp 0.wav
+sfx/Player/derp 1.wav
+sfx/Player/hurt grunt .wav
+sfx/Player/hurt grunt 1.wav
+sfx/Player/hurt grunt 2.wav
+sfx/Player/isaac dies new 1.wav
+sfx/Player/isaac dies new 2.wav
+sfx/Player/isaac dies new.wav
+sfx/Ragman 1.wav
+sfx/Ragman 2.wav
+sfx/Ragman 3.wav
+sfx/Ragman 4.wav
+sfx/Satan/hand laser.wav
+sfx/Satan/satan appear.wav
+sfx/Satan/satan blast 1.wav
+sfx/Satan/satan blast 2.wav
+sfx/Satan/satan charge up 2.wav
+sfx/Satan/satan charge up.wav
+sfx/Satan/satan grow.wav
+sfx/Satan/satan hurt.wav
+sfx/Satan/satan rise up.wav
+sfx/Satan/satan spit 2.wav
+sfx/Satan/satan spit 3.wav
+sfx/Satan/satan spit.wav
+sfx/Satan/satan stomp 2.wav
+sfx/Satan/satan stomp 3.wav
+sfx/Satan/satan stomp.wav
+sfx/TheForsakenLaugh.wav
+sfx/TheForsakenScream.wav
+sfx/TheStainBurst.wav
+sfx/Voiceover/___.wav
+sfx/Voiceover/___-2.wav
+sfx/Voiceover/___-3.wav
+sfx/Voiceover/48 Hr Energy 6.wav
+sfx/Voiceover/Addicted_01.wav
+sfx/Voiceover/Algiz 3.wav
+sfx/Voiceover/Amnesia 2.wav
+sfx/Voiceover/Ansuz 1.wav
+sfx/Voiceover/Bad Gas 2.wav
+sfx/Voiceover/Bad Trip 1.wav
+sfx/Voiceover/Balls of Steel 4.wav
+sfx/Voiceover/Berkano 3.wav
+sfx/Voiceover/Bombs Are Key 1.wav
+sfx/Voiceover/Card Against Humanity 3.wav
+sfx/Voiceover/Chaos Card 2.wav
+sfx/Voiceover/Credit Card 2.wav
+sfx/Voiceover/Dagaz 3.wav
+sfx/Voiceover/Death 3.wav
+sfx/Voiceover/Dice Shard_04.wav
+sfx/Voiceover/Ehwaz 1.wav
+sfx/Voiceover/Emergency_03.wav
+sfx/Voiceover/Explosive Diahhrea 2.wav
+sfx/Voiceover/Full Health 1.wav
+sfx/Voiceover/Hagalaz 3.wav
+sfx/Voiceover/Health Down 2.wav
+sfx/Voiceover/Health Up 1.wav
+sfx/Voiceover/Hematemisis 1.wav
+sfx/Voiceover/I Found Pills 3.wav
+sfx/Voiceover/Infested!_02.wav
+sfx/Voiceover/Infested_08.wav
+sfx/Voiceover/Jail Card_04.wav
+sfx/Voiceover/Jera 2.wav
+sfx/Voiceover/Joker 3.wav
+sfx/Voiceover/Judgement 3.wav
+sfx/Voiceover/Justice 3.wav
+sfx/Voiceover/Larger_03.wav
+sfx/Voiceover/Lemon Party 1.wav
+sfx/Voiceover/Luck Down 2.wav
+sfx/Voiceover/Luck Up 1.wav
+sfx/Voiceover/Paralysis 3.wav
+sfx/Voiceover/Percs1.wav
+sfx/Voiceover/Perthro 1.wav
+sfx/Voiceover/Pheromones 2.wav
+sfx/Voiceover/Power Pill_09.wav
+sfx/Voiceover/Pretty Fly 5.wav
+sfx/Voiceover/Puberty 1.wav
+sfx/Voiceover/Q Mark_05.wav
+sfx/Voiceover/R U A WIZ 2.wav
+sfx/Voiceover/Range Down 2.wav
+sfx/Voiceover/Range Up 1.wav
+sfx/Voiceover/Relax 1.wav
+sfx/Voiceover/Retro_05.wav
+sfx/Voiceover/Rules Card 1.wav
+sfx/Voiceover/See 4Ever 1.wav
+sfx/Voiceover/See 4ever 2.wav
+sfx/Voiceover/Small_05.wav
+sfx/Voiceover/Speed Down 2.wav
+sfx/Voiceover/Speed Up 2.wav
+sfx/Voiceover/Strength 1.wav
+sfx/Voiceover/Suicide King 3.wav
+sfx/Voiceover/Tears Down 5.wav
+sfx/Voiceover/Tears Up 2.wav
+sfx/Voiceover/Telepills 4.wav
+sfx/Voiceover/Temperance 2.wav
+sfx/Voiceover/The Chariot 3.wav
+sfx/Voiceover/The Devil 2.wav
+sfx/Voiceover/The Emporer 1.wav
+sfx/Voiceover/The Empress 1.wav
+sfx/Voiceover/The Fool 2.wav
+sfx/Voiceover/The Hanged Man 1.wav
+sfx/Voiceover/The Hermit 1.wav
+sfx/Voiceover/The Hierophant 1.wav
+sfx/Voiceover/The High Priestess 3.wav
+sfx/Voiceover/The Lovers 1.wav
+sfx/Voiceover/The Magician 2.wav
+sfx/Voiceover/The Moon 3.wav
+sfx/Voiceover/The Stars 1.wav
+sfx/Voiceover/The Sun 3.wav
+sfx/Voiceover/The Tower 3.wav
+sfx/Voiceover/The World 1.wav
+sfx/Voiceover/Two Of Clubs 2.wav
+sfx/Voiceover/Two Of Diamonds 2.wav
+sfx/Voiceover/Two Of Hearts 1.wav
+sfx/Voiceover/Two Of Spades 1.wav
+sfx/Voiceover/Wheel Of Fortune 1.wav
+sfx/WetFootstep1.wav
+sfx/WetFootstep2.wav
+sfx/WetFootstep3.wav

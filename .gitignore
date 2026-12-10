@@ -1,0 +1,9 @@
+# Archivos del juego: tienen copyright y no se suben
+extraccion/
+extraido/
+mod/
+*.a
+*.wav
+*.ogg
+*.xml
+__pycache__/
